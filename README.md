@@ -20,4 +20,4 @@ Deploy to GitHub Pages
 3. In the repo, go to Settings  Pages
 4. Under Build and deployment, set Source to Deploy from a branch
 5. Select the default branch  main and root folder /, then Save. 
-6. After that the site will be live at a URL like: 
+6. After that the site will be live at a URL like: https://kanok99.github.io/Task-Tracker-App/
