@@ -1,0 +1,88 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+:root{
+  --bg:#0b1020;
+  --panel:#121a2f;
+  --muted:#95a0b5;
+  --text:#e7ecf6;
+  --accent:#4da3ff;
+  --accent-2:#7cf29c;
+  --danger:#ff6b6b;
+}
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% -20%, #1c2750 10%, transparent 60%), var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.container{
+  max-width: 980px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+header h1{
+  margin: 0 0 4px;
+  font-size: clamp(28px, 4vw, 40px);
+}
+.tagline{color:var(--muted); margin-top:0}
+
+.card{
+  background: linear-gradient(180deg, #161f39, #0f162b);
+  border: 1px solid #1e2a50;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  margin-top: 18px;
+}
+
+.field{margin-bottom:14px}
+label{display:block; font-weight:600; margin-bottom:6px}
+.req{color:var(--danger)}
+input[type="text"], input[type="date"], textarea{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #2b3a6a;
+  background:#0d1530;
+  color:var(--text);
+  outline:none;
+}
+input:focus, textarea:focus{border-color:var(--accent)}
+.help{color:var(--muted)}
+.error{color:var(--danger); display:block; min-height:1.2em}
+
+.actions{display:flex; gap:10px; flex-wrap:wrap}
+button{
+  padding:10px 16px;
+  border-radius:10px;
+  border:1px solid #2b3a6a;
+  background: linear-gradient(180deg, #1f2c58, #132043);
+  color: var(--text);
+  cursor:pointer;
+  font-weight:600;
+}
+button:hover{filter:brightness(1.1)}
+button.secondary{background:#172245}
+button.danger{background:#3a1320; border-color:#5a1d2f}
+
+.table-wrap{overflow:auto}
+table{
+  width:100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 15px;
+}
+th, td{
+  border-bottom: 1px solid #24325d;
+  padding: 10px 8px;
+  vertical-align: top;
+}
+th{ text-align:left; color:#b9c6e3; font-weight:700}
+td .badge{
+  display:inline-block; padding:2px 8px; border-radius:999px;
+  background:#0e2a18; border:1px solid #1c6b3b; color:#aaf0c8;
+}
+td .badge.pending{ background:#29150f; border-color:#6b361c; color:#ffd1b3}
+td .badge.done{ background:#0e2a18; border-color:#1c6b3b; color:#aaf0c8}
+.action-row{display:flex; gap:8px}
+.action-row button{padding:6px 10px; font-size:13px}
+footer{color:var(--muted); margin-top:24px; text-align:center}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Tracker App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Task Tracker</h1>
+        <p class="tagline">Add tasks with a name, description, and deadline — they’ll be saved in your browser.</p>
+      </header>
+
+      <section aria-labelledby="form-title" class="card">
+        <h2 id="form-title">Add a Task</h2>
+        <form id="taskForm" novalidate>
+          <div class="field">
+            <label for="taskName">Task name <span aria-hidden="true" class="req">*</span></label>
+            <input type="text" id="taskName" name="taskName" placeholder="e.g., Finish assignment" required />
+            <small class="error" id="taskNameError" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="taskDescription">Description</label>
+            <textarea id="taskDescription" name="taskDescription" rows="3" placeholder="Optional details..."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="taskDeadline">Deadline</label>
+            <input type="date" id="taskDeadline" name="taskDeadline" />
+            <small class="help">Leave blank if no deadline</small>
+          </div>
+
+          <div class="actions">
+            <button type="submit">Add Task</button>
+            <button type="button" id="clearAll" class="secondary">Clear All</button>
+          </div>
+        </form>
+      </section>
+
+      <section aria-labelledby="table-title" class="card">
+        <h2 id="table-title">Tasks</h2>
+        <div class="table-wrap">
+          <table id="taskTable">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Task</th>
+                <th>Description</th>
+                <th>Deadline</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="taskBody">
+              <!-- rows rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <p>Built with plain HTML, CSS, and JavaScript.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
